@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="tatasumo" size="1.000000 1.000000" />
+    <ImageTarget name="starwarsforce" size="1.000000 1.000000" />
+    <ImageTarget name="scorpio" size="1.000000 1.000000" />
+    <ImageTarget name="safari" size="1.000000 1.000000" />
+    <ImageTarget name="innova" size="1.000000 1.000000" />
+    <ImageTarget name="fortuner" size="1.000000 1.000000" />
+    <ImageTarget name="ertiga" size="1.000000 1.000000" />
+    <ImageTarget name="bolero" size="1.000000 1.000000" />
+    <ImageTarget name="bajajpulsar" size="1.000000 1.000000" />
+    <ImageTarget name="ashokleyland" size="1.000000 1.000000" />
+    <ImageTarget name="smithgun" size="1.000000 1.000000" />
+    <ImageTarget name="sigpistol" size="1.000000 1.000000" />
+    <ImageTarget name="scar_assult" size="1.000000 1.000000" />
+    <ImageTarget name="pythonrevolver" size="1.000000 1.000000" />
+    <ImageTarget name="mp5submachinegunwith-" size="1.000000 1.000000" />
+    <ImageTarget name="minishot" size="1.000000 1.000000" />
+    <ImageTarget name="m4carb" size="1.000000 1.000000" />
+    <ImageTarget name="glock_19handgun" size="1.000000 1.000000" />
+    <ImageTarget name="berettam9pistolwi" size="1.000000 1.000000" />
+    <ImageTarget name="barret" size="1.000000 1.000000" />
+    <ImageTarget name="walkie_talkie" size="1.000000 0.983670" />
+    <ImageTarget name="Leptop_Millatory" size="1.000000 1.000000" />
+    <ImageTarget name="Transmitter" size="1.000000 1.000000" />
+    <ImageTarget name="CAR_2" size="500.000000 500.000000" />
+  </Tracking>
+</QCARConfig>

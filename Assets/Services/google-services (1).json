@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1091247228865",
+    "firebase_url": "https://sih-finale-ar-default-rtdb.firebaseio.com",
+    "project_id": "sih-finale-ar",
+    "storage_bucket": "sih-finale-ar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091247228865:android:ee45d337c9c4cff2b2d140",
+        "android_client_info": {
+          "package_name": "com.ved.UDPSIHGrandFINAL"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxTij6V7ORng7S5imeFW43Eh_Ow_iOf58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
