@@ -53,11 +53,14 @@ Firebase Unity SDK 12.4.1 · TextMesh Pro · Android 11 (API 30) or later
 - The same item is counted again each time its image is found again.
 - Firebase updates read and then write the whole list, so two phones scanning at once could overwrite
   each other. A database transaction per item would fix this.
-- The login is a prototype: accounts are stored as plain text on the device. Don't use a real password.
+- The login is a local prototype: accounts are stored on the device as salted PBKDF2-SHA256 hashes,
+  with no server and no account recovery. Don't use a real password.
 - The location shown on screen is fixed demo text, not GPS.
 
 ## Team and credits
 
 Built by Team 17012 for Smart India Hackathon 2024.
 
-3D models in `Assets/Prefeb` are third-party and remain under their authors' licenses.
+Team members: _to be added by the team_.
+
+Third-party software and its licences are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
