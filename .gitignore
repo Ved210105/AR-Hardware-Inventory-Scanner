@@ -68,3 +68,10 @@ crashlytics-build.properties
 # Local archive backups and scratch files
 /*.zip
 /Temp.txt
+
+# --- Secrets: keep local, never commit (see SETUP_KEYS.md) ---
+google-services.json
+google-services (*).json
+GoogleService-Info.plist
+/Assets/VuforiaLicense.cs
+/Assets/VuforiaLicense.cs.meta
